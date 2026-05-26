@@ -8,6 +8,8 @@ Relevant weather station data from the Danish Meteorological Institute (Jensen, 
 
 
 References:
+
 Jensen, C. D. (2025). Weather Observations from Greenland 1958-2024 (No. 25–08). Danish Meteorological Institute. Retrieved from Danish Meteorological Institute website: https://www.dmi.dk/fileadmin/Rapporter/2025/DMIRep25-08.pdf
+
 Natural Earth. (2025, December 17). Natural Earth—Free vector and raster map data at 1:10m, 1:50m, and 1:110m scales. Retrieved December 17, 2025, from https://www.naturalearthdata.com/
 
