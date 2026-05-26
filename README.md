@@ -13,3 +13,4 @@ Jensen, C. D. (2025). Weather Observations from Greenland 1958-2024 (No. 25–08
 
 Natural Earth. (2025, December 17). Natural Earth—Free vector and raster map data at 1:10m, 1:50m, and 1:110m scales. Retrieved December 17, 2025, from https://www.naturalearthdata.com/
 
+Thomas, E. K. (2026). ekthomas/The Greenland Water Isotope Database: Code 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.20396074
