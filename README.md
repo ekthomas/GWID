@@ -2,3 +2,12 @@
 Greenland Water Isotope Database
 
 These are files and code to conduct analyses and plot results in the initial paper about the Greenland Water Isotope Database, submitted in summer 2026.
+
+Relevant weather station data from the Danish Meteorological Institute (Jensen, 2025) and hillshade images for map making (Natural Earth, 2025) are available on Zenodo (Thomas, 2026).
+
+
+
+References:
+Jensen, C. D. (2025). Weather Observations from Greenland 1958-2024 (No. 25–08). Danish Meteorological Institute. Retrieved from Danish Meteorological Institute website: https://www.dmi.dk/fileadmin/Rapporter/2025/DMIRep25-08.pdf
+Natural Earth. (2025, December 17). Natural Earth—Free vector and raster map data at 1:10m, 1:50m, and 1:110m scales. Retrieved December 17, 2025, from https://www.naturalearthdata.com/
+
