@@ -1,5 +1,5 @@
-# GWID
-Greenland Water Isotope Database
+# GWID code
+Greenland Water Isotope Database: code
 
 These are files and code to conduct analyses and plot results shown in the Greenland Water Isotope Database publication, submitted in summer 2026.
 
