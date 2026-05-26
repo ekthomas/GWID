@@ -1,7 +1,7 @@
 # GWID
 Greenland Water Isotope Database
 
-These are files and code to conduct analyses and plot results in the initial paper about the Greenland Water Isotope Database, submitted in summer 2026.
+These are files and code to conduct analyses and plot results shown in the Greenland Water Isotope Database publication, submitted in summer 2026.
 
 Relevant weather station data from the Danish Meteorological Institute (Jensen, 2025) and hillshade images for map making (Natural Earth, 2025) are available on Zenodo (Thomas, 2026).
 
